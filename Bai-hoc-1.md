@@ -23,16 +23,16 @@ Ban đầu ra đời để phát triển web động, nay PHP còn được dùn
 - Có nhiều framework mạnh mẽ: Laravel, Symfony, CodeIgniter...
 
 1.2. Cú pháp PHP cơ bản
-<?php
+`<?php
   // Mã PHP
   echo "Xin chào!";
-?>
+?>`
 1.3. Biến
-<?php
+``<?php
   $name = "Hang";
   $age = 20;
   echo "Tên tôi là $name, $age tuổi";
-?>
+?>``
 1.4. Kiểu dữ liệu chính
 - Chuỗi (string)
 - Số nguyên (integer), số thực (float)
