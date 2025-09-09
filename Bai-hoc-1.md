@@ -21,6 +21,7 @@ Ban đầu ra đời để phát triển web động, nay PHP còn được dùn
 - Dễ học, dễ triển khai.
 - Tích hợp tốt với nhiều cơ sở dữ liệu (MySQL, PostgreSQL, SQLite...).
 - Có nhiều framework mạnh mẽ: Laravel, Symfony, CodeIgniter...
+
 1.2. Cú pháp PHP cơ bản
 <?php
   // Mã PHP
