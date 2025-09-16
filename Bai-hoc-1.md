@@ -42,10 +42,14 @@ Ban đầu ra đời để phát triển web động, nay PHP còn được dùn
 - Boolean (true/false)
 - Mảng (array)
 - Đối tượng (object)
+
+
 1.5 Trong PHP, các nhóm cấu trúc điều khiển chính gồm:
 Rẽ nhánh: if, if-else, elseif, switch-case.
 Lặp: for, while, do-while, foreach.
 Nhảy: break, continue, exit/die.
+
+
 1.6 Hàm
 Hàm: khối lệnh dùng nhiều lần, giúp code ngắn gọn và dễ bảo trì.
 `function tenHam($thamso = giatri) {
@@ -53,6 +57,8 @@ Hàm: khối lệnh dùng nhiều lần, giúp code ngắn gọn và dễ bảo 
     return ketqua;
 }
 `
+
+
 1.7 Vai trò của PHP trong ứng dụng web
 - Ngôn ngữ xử lý phía server
 PHP chạy trên máy chủ, xử lý logic rồi trả về HTML cho trình duyệt.
