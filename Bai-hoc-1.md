@@ -42,3 +42,29 @@ Ban đầu ra đời để phát triển web động, nay PHP còn được dùn
 - Boolean (true/false)
 - Mảng (array)
 - Đối tượng (object)
+1.5 Trong PHP, các nhóm cấu trúc điều khiển chính gồm:
+Rẽ nhánh: if, if-else, elseif, switch-case.
+Lặp: for, while, do-while, foreach.
+Nhảy: break, continue, exit/die.
+1.6 Hàm
+Hàm: khối lệnh dùng nhiều lần, giúp code ngắn gọn và dễ bảo trì.
+`function tenHam($thamso = giatri) {
+    // code
+    return ketqua;
+}
+`
+1.7 Vai trò của PHP trong ứng dụng web
+- Ngôn ngữ xử lý phía server
+PHP chạy trên máy chủ, xử lý logic rồi trả về HTML cho trình duyệt.
+- Kết nối cơ sở dữ liệu
+PHP dễ dàng làm việc với MySQL, MariaDB, PostgreSQL… để lưu trữ và truy xuất dữ liệu.
+- Xử lý biểu mẫu (form)
+Lấy dữ liệu người dùng nhập (login, đăng ký, đặt hàng…) và xử lý.
+- Quản lý phiên & cookie
+Dùng để đăng nhập, giỏ hàng, cá nhân hóa trải nghiệm.
+- Tạo nội dung động
+Sinh ra các trang web thay đổi theo dữ liệu (ví dụ: trang tin tức, sản phẩm).
+- Hỗ trợ framework mạnh mẽ
+Laravel, Symfony, CodeIgniter… giúp phát triển ứng dụng web nhanh, bảo mật, dễ mở rộng.
+📌 Kết luận:
+PHP là nền tảng quan trọng trong phát triển web động, giúp ứng dụng web tương tác, lưu trữ dữ liệu, bảo mật và dễ mở rộng.
