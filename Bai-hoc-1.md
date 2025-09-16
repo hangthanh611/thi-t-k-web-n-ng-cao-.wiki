@@ -11,7 +11,7 @@
 3. Chủ đề C :
 
 ## Thực hành
-1.1. Giới thiệu PHP
+# 1.1. Giới thiệu PHP
 
 ***
 PHP (Hypertext Preprocessor) là ngôn ngữ lập trình server-side phổ biến nhất hiện nay.
@@ -52,6 +52,7 @@ Nhảy: break, continue, exit/die.
 
 1.6 Hàm
 Hàm: khối lệnh dùng nhiều lần, giúp code ngắn gọn và dễ bảo trì.
+
 `function tenHam($thamso = giatri) {
     // code
     return ketqua;
@@ -74,3 +75,4 @@ Sinh ra các trang web thay đổi theo dữ liệu (ví dụ: trang tin tức, 
 Laravel, Symfony, CodeIgniter… giúp phát triển ứng dụng web nhanh, bảo mật, dễ mở rộng.
 📌 Kết luận:
 PHP là nền tảng quan trọng trong phát triển web động, giúp ứng dụng web tương tác, lưu trữ dữ liệu, bảo mật và dễ mở rộng.
+
