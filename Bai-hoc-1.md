@@ -76,3 +76,10 @@ Laravel, Symfony, CodeIgniter… giúp phát triển ứng dụng web nhanh, b�
 📌 Kết luận:
 PHP là nền tảng quan trọng trong phát triển web động, giúp ứng dụng web tương tác, lưu trữ dữ liệu, bảo mật và dễ mở rộng.
 
+
+2.1 Giới thiệu Laravel:
+
+*** Laravel là một framework PHP mã nguồn mở, dùng để phát triển ứng dụng web theo mô hình MVC (Model – View – Controller).
+Nó được tạo ra để giúp lập trình viên viết code nhanh hơn, rõ ràng hơn và bảo trì dễ dàng hơn.
+Laravel có cú pháp ngắn gọn, hiện đại và tích hợp nhiều tính năng mạnh mẽ.
+Laravel là framework PHP mạnh mẽ, hiện đại, giúp xây dựng ứng dụng web nhanh, bảo mật, dễ bảo trì và được cộng đồng dùng rất rộng rãi.
