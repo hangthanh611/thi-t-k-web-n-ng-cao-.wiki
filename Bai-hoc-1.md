@@ -210,3 +210,14 @@ class PermissionController extends Controller
         return redirect()->back()->with('success', 'Đã cấp quyền cho bác sĩ.');
     }
 }`
+* User Story 6 : View
+Khái niệm
+View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
+
+Trong Laravel, view được viết bằng Blade Template (có cú pháp mở rộng từ HTML + PHP).
+
+Cấu trúc thư mục
+/resources/views/ Ví dụ: resources/views/medical/index.blade.php
+
+Hiển thị dữ liệu từ controller
+Ví dụ controller:
