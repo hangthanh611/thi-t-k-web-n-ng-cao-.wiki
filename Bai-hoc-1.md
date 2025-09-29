@@ -1,6 +1,8 @@
 # 📘 Bài học : PHP và Laravel
 
-[text](url)User Story 1:
+[text](url)
+User Story 1:
+
 The goal was to understand the foundational syntax of PHP and its usage in writing dynamic and efficient PHP code.
 
 Key Points Covered:
@@ -16,8 +18,10 @@ Data Types: PHP supports a variety of data types, including strings, integers, b
 Control Structures: If-else, loops (for, while, foreach), and switch statements were also discussed.
 
 Functions: Functions are defined using the function keyword followed by a name and parentheses for parameters.
+
 <?php
 $say = "hello";
+
 <?php
 
 namespace App\Http\Controllers;
