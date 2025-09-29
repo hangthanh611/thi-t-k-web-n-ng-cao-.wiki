@@ -19,17 +19,17 @@ Control Structures: If-else, loops (for, while, foreach), and switch statements 
 
 Functions: Functions are defined using the function keyword followed by a name and parentheses for parameters.
 
-<?php
+``<?php
 $say = "hello";
 
-<?php
+<?php``
 
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 
 class testController extends Controller
-{
+`{
     public function index(){
 
         $hang = "Hang say Hello";
@@ -37,5 +37,5 @@ class testController extends Controller
     return view('testView');
     }
     
-}
+}`
 
