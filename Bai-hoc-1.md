@@ -41,7 +41,7 @@ class testController extends Controller
 
 ***
 
-## Story 2:
+# User Story 2:
 
 php programming Control The goal of this user story was to explore how PHP manages program flow, including loops, conditional statements, and function control.
 
@@ -73,7 +73,7 @@ $age = 20;`
 ?>`
 
 ***
-[text](url)User Story 3:
+# User Story 3:
 
 Methods This user story focused on understanding PHP methods, which are essential for structuring and organizing code, particularly in object-oriented programming.
 
@@ -115,7 +115,7 @@ echo "Kết quả trừ: " . $calc->subtract(5, 3);  //
 
 ***
 
-[text](url)User Story 4:
+# User Story 4:
 
 Php in Web App Development This user story emphasized the role of PHP in the broader context of web application development.
 
@@ -157,21 +157,21 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 </form>`
 
 ***
-[text](url) Shrint Meeting 3: ‹ Module & Revien>
+# Shrint Meeting 3: ‹ Module & Revien>
 
 Hệ thống quản lý cá nhân
 
 đối tượng: bệnh nhân Bác sĩ Hệ thống blockchain Quản trị viên
 
 ***
-[text](url)Route
-Route Introduction
+# User Strong 5: Route
+## Route Introduction
 Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
-[text](url)Khái niệm:
+# Khái niệm:
 Controller là nơi xử lý logic giữa Route và View (hoặc Model).
 Nhận request từ người dùng → xử lý → trả về response (HTML, JSON…).
 Theo chuẩn OOP, Controller nên gọn, chia nhỏ logic ra các lớp Service nếu cần.
-[text](url)Luồng cơ bản:
+# Luồng cơ bản:
 Route → Controller → Model → View
 
 #Minh họa controller đặc sắc:
@@ -211,7 +211,8 @@ class PermissionController extends Controller
         return redirect()->back()->with('success', 'Đã cấp quyền cho bác sĩ.');
     }
 }`
-* User Story 6 : View
+***
+#  User Story 6 : View
 Khái niệm
 View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
 
@@ -283,7 +284,10 @@ function loadData() {
     <input name="ipfs_hash" />
     <button type="submit">Lưu</button>
 </form>`
-[text](url)User Story 8: Model ( database )
+
+***
+
+# User Story 8: Model ( database )
 
 In software design, a Model refers to the data structure that represents the data you are working with in your application. It's a blueprint of the data entities that your application will interact with, and it usually maps to a table in a database (in a relational database). The Model encapsulates the business logic and data validation associated with the data.
 
@@ -315,7 +319,10 @@ class Patient(db.Model):
         self.birth_date = birth_date
         self.medical_history = medical_history
 `
-[text](url)User Story 9: ORM
+
+***
+
+# User Story 9: ORM
 
 ORM is a programming technique that allows developers to interact with a relational database using object-oriented programming (OOP) principles. Instead of writing raw SQL queries, developers can work with Python classes and objects, and the ORM library will handle the conversion to SQL under the hood.
 
@@ -338,7 +345,7 @@ php artisan db: seed `
 3.cho dữ liệu vào trong DatabaseSeeder tiếp đến
 `php artisan db:seed`
 
-[text](url)User Story 10: CRUD
+# User Story 10: CRUD
 
 CRUD operations are the basic functions for interacting with data in a database:
 
