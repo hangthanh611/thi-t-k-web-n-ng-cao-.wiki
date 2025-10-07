@@ -37,6 +37,7 @@ class testController extends Controller
     }
     
 }`
+
 * Review Outcome: The user story was successfully completed. All the key elements of PHP syntax were clearly understood, including variables, operators, loops, and control structures. php Syntax
 
 ***
@@ -123,17 +124,22 @@ Key Points Covered:
 
 Dynamic Content Generation: PHP is widely used to generate dynamic web pages by embedding PHP code within HTML.
 
+
 Database Interaction: PHP works seamlessly with MySQL (or other databases) for CRUD operations (Create, Read, Update, Delete).
+
 
 Sessions and Cookies: PHP handles user sessions and cookies, which are essential for maintaining state across page requests.
 
+
 Handling Forms: PHP is used to process form data sent via GET or POST methods, including validation and saving to a database.
+
 
 Security: PHP includes built-in functions for security, like filtering input, protecting against SQL injection, and using prepared statements.
 
 Frameworks: Tools like Laravel make PHP development even more efficient by offering features like routing, middleware, and ORM (Eloquent).
 
 Review Outcome: This user story was successfully completed. PHP's role in web development was clearly understood, including its ability to create dynamic pages, interact with databases, and manage sessions.
+
 
 `<?php
 
@@ -219,7 +225,8 @@ View là phần giao diện người dùng — nơi hiển thị dữ liệu đ�
 Trong Laravel, view được viết bằng Blade Template (có cú pháp mở rộng từ HTML + PHP).
 
 Cấu trúc thư mục
-/resources/views/ Ví dụ: resources/views/medical/index.blade.php
+/resources/views/ 
+Ví dụ: resources/views/medical/index.blade.php
 
 Hiển thị dữ liệu từ controller
 Ví dụ controller:
@@ -293,6 +300,8 @@ In software design, a Model refers to the data structure that represents the dat
 
 Example for your health system: A Patient model could represent a person who has health data, with attributes such as patient_id, name, birth_date, medical_history, etc.
 Model (Patient Model)
+
+
 `<php?
 from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
@@ -344,7 +353,7 @@ php artisan db: seed `
 * down
 `php artisan make:migration create_patients_table`
 3.cho dữ liệu vào trong DatabaseSeeder tiếp đến
-`php artisan db:seed`
+`php artisan db:seed `
 
 # User Story 10: CRUD
 
@@ -375,6 +384,8 @@ Read (Retrieve All Patients)
 Read (Retrieve a Single Patient by ID)
 def get_patient_by_id(patient_id):
     return Patient.query.get(patient_id)`
+
+
 Update (Modify Patient Data):
 
 `def update_patient(patient_id, name=None, birth_date=None, medical_history=None):
@@ -388,6 +399,8 @@ Update (Modify Patient Data):
             patient.medical_history = medical_history
         db.session.commit()
     return patient`
+
+
 Delete (Remove a Patient):
 
 `def delete_patient(patient_id):
