@@ -318,7 +318,7 @@ class Patient(db.Model):
         [self.name](http://self.name/) = name
         self.birth_date = birth_date
         self.medical_history = medical_history``
-`
+``
 
 ***
 
