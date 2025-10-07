@@ -296,8 +296,7 @@ Model (Patient Model)
 `<php?
 from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
-
-# Khởi tạo đối tượng SQLAlchemy
+    # Khởi tạo đối tượng SQLAlchemy
 db = SQLAlchemy()
 
 class Patient(db.Model):
