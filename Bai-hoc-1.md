@@ -1,6 +1,6 @@
 # 📘 Bài học : PHP và Laravel
 
-[text](url)User Story 1:
+# User Story 1:
 
 The goal was to understand the foundational syntax of PHP and its usage in writing dynamic and efficient PHP code.
 
