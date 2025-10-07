@@ -21,6 +21,7 @@ Functions: Functions are defined using the function keyword followed by a name a
 `<?php
 $say = "hello";
 `
+
 Example:
 
 `<?php
@@ -63,8 +64,7 @@ Function Calls: Functions were discussed as a method for breaking up code into r
 Review Outcome: The task was completed successfully. All concepts related to control structures in PHP were covered effectively, and understanding of how to manage control flow in PHP was demonstrated.
 
 
-`
-<?php
+`<?php
 
 $age = 20;
 
@@ -73,7 +73,7 @@ if ($age >= 18) {
 } else {
     echo "Bạn chưa đủ tuổi trưởng thành.";
 }
-?>`
+?> `
 
 ***
 # User Story 3:
