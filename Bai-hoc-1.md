@@ -293,7 +293,8 @@ In software design, a Model refers to the data structure that represents the dat
 
 Example for your health system: A Patient model could represent a person who has health data, with attributes such as patient_id, name, birth_date, medical_history, etc.
 Model (Patient Model)
-`from flask_sqlalchemy import SQLAlchemy
+`<php?
+from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
 
 # Khởi tạo đối tượng SQLAlchemy
