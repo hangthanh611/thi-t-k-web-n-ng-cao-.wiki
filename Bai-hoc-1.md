@@ -41,7 +41,7 @@ class testController extends Controller
 
 ***
 
-[text](url)User Story 2:
+## Story 2:
 
 php programming Control The goal of this user story was to explore how PHP manages program flow, including loops, conditional statements, and function control.
 
