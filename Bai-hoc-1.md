@@ -20,18 +20,20 @@ Functions: Functions are defined using the function keyword followed by a name a
 
 `<?php
 $say = "hello";
+`
+Example:
 
-<?php`
+`<?php
 
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 
 class testController extends Controller
-`{
+{
     public function index(){
 
-        $hang = "Hang say Hello";
+        $nguyet = "Hang say Hello";
         echo $hang;
     return view('testView');
     }
