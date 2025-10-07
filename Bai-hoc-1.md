@@ -73,7 +73,7 @@ if ($age >= 18) {
 } else {
     echo "Bạn chưa đủ tuổi trưởng thành.";
 }
-?> `
+?>`
 
 ***
 # User Story 3:
