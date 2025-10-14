@@ -2,21 +2,21 @@
 
 # User Story 1:
 
-The goal was to understand the foundational syntax of PHP and its usage in writing dynamic and efficient PHP code.
+* The goal was to understand the foundational syntax of PHP and its usage in writing dynamic and efficient PHP code.
 
 Key Points Covered:
 
-PHP Tags: PHP code is enclosed within tags, and = ?> for short echo syntax.
+* PHP Tags: PHP code is enclosed within tags, and = ?> for short echo syntax.
 
-Variables: Variables in PHP begin with the $ symbol, followed by the variable name.
+* Variables: Variables in PHP begin with the $ symbol, followed by the variable name.
 
-Statements & Semicolons: PHP statements end with semicolons (;), signaling the end of an instruction.
+* Statements & Semicolons: PHP statements end with semicolons (;), signaling the end of an instruction.
 
-Data Types: PHP supports a variety of data types, including strings, integers, booleans, arrays, and objects.
+* Data Types: PHP supports a variety of data types, including strings, integers, booleans, arrays, and objects.
 
-Control Structures: If-else, loops (for, while, foreach), and switch statements were also discussed.
+* Control Structures: If-else, loops (for, while, foreach), and switch statements were also discussed.
 
-Functions: Functions are defined using the function keyword followed by a name and parentheses for parameters.
+* Functions: Functions are defined using the function keyword followed by a name and parentheses for parameters.
 
 `<?php
 $say = "hello";
@@ -38,7 +38,6 @@ class testController extends Controller
         echo $hang;
     return view('testView');
     }
-    
 }`
 
 * Review Outcome: The user story was successfully completed. All the key elements of PHP syntax were clearly understood, including variables, operators, loops, and control structures. php Syntax
