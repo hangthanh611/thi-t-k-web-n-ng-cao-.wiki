@@ -24,7 +24,7 @@ $say = "hello";
 
 Example:
 
-`<?php
+```php
 
  namespace App\Http\Controllers;
 
@@ -39,7 +39,7 @@ Example:
         echo $hang;
     return view('testView');
     }
-}`
+}```
 
 
 * Review Outcome: The user story was successfully completed. All the key elements of PHP syntax were clearly understood, including variables, operators, loops, and control structures. php Syntax
