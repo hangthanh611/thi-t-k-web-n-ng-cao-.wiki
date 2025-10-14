@@ -150,7 +150,8 @@ Frameworks: Tools like Laravel make PHP development even more efficient by offer
 Review Outcome: This user story was successfully completed. PHP's role in web development was clearly understood, including its ability to create dynamic pages, interact with databases, and manage sessions.
 
 
-`<?php
+```
+<?php
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $name = $_POST['name'];
@@ -169,7 +170,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     Tên: <input type="text" name="name"><br>
     Email: <input type="text" name="email"><br>
     <input type="submit">
-</form>`
+</form>
+```
 
 ***
 # Shrint Meeting 3: ‹ Module & Revien>
@@ -181,11 +183,11 @@ Hệ thống quản lý cá nhân
 ***
 # User Strong 5: Route
 ## Route Introduction
-Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
+* Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
 # Khái niệm:
-Controller là nơi xử lý logic giữa Route và View (hoặc Model).
-Nhận request từ người dùng → xử lý → trả về response (HTML, JSON…).
-Theo chuẩn OOP, Controller nên gọn, chia nhỏ logic ra các lớp Service nếu cần.
+* Controller là nơi xử lý logic giữa Route và View (hoặc Model).
+* Nhận request từ người dùng → xử lý → trả về response (HTML, JSON…).
+* Theo chuẩn OOP, Controller nên gọn, chia nhỏ logic ra các lớp Service nếu cần.
 # Luồng cơ bản:
 Route → Controller → Model → View
 
@@ -194,7 +196,8 @@ Route → Controller → Model → View
 Chức năng: Bệnh nhân cấp quyền truy cập hồ sơ y tế cho bác sĩ
 
 
-`namespace App\Http\Controllers;
+```
+namespace App\Http\Controllers;
 
 use App\Models\MedicalRecord;
 use App\Models\Permission;
@@ -225,25 +228,26 @@ class PermissionController extends Controller
 
         return redirect()->back()->with('success', 'Đã cấp quyền cho bác sĩ.');
     }
-}`
+}
+```
 ***
 #  User Story 6 : View
-Khái niệm
-View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
+1. Khái niệm
+* View là phần giao diện người dùng — nơi hiển thị dữ liệu đã xử lý từ controller.
 
 Trong Laravel, view được viết bằng Blade Template (có cú pháp mở rộng từ HTML + PHP).
 
-Cấu trúc thư mục
+2.Cấu trúc thư mục
 /resources/views/ 
 Ví dụ: resources/views/medical/index.blade.php
 
-Hiển thị dữ liệu từ controller
+3.Hiển thị dữ liệu từ controller
 Ví dụ controller:
-`
+```
 return view('medical.index', ['records' => $records]);
-`
+```
 View nhận được biến $records và hiển thị:
-`
+```
 <h1>Hồ sơ y tế của bạn</h1>
 
 @foreach($records as $record)
@@ -252,10 +256,10 @@ View nhận được biến $records và hiển thị:
         <p>Hash IPFS: {{ $record->ipfs_hash }}</p>
     </div>
 @endforeach
-`
+```
 4.Tái sử dụng layout
 Laravel hỗ trợ layout (master page):
-`
+```
 <!-- layout.blade.php -->
 <html>
   <body>
@@ -274,11 +278,11 @@ Laravel hỗ trợ layout (master page):
     <p>Danh sách hồ sơ y tế</p>
     <!-- Hiển thị hồ sơ -->
 @endsection
-`
-Giao tiếp Ajax (nâng cao)
+```
+5.Giao tiếp Ajax (nâng cao)
 Kết hợp Vue.js hoặc jQuery để làm view động hơn (hiện đại hơn):
 
-`
+```
 <button onclick="loadData()">Xem hồ sơ</button>
 <div id="result"></div>
 
@@ -291,15 +295,16 @@ function loadData() {
         });
 }
 </script>
-`
+```
 6.Form gửi dữ liệu (POST):
-`
+```
 <form method="POST" action="{{ route('medical.store') }}">
     @csrf
     <label>IPFS Hash:</label>
     <input name="ipfs_hash" />
     <button type="submit">Lưu</button>
-</form>`
+</form>
+```
 
 ***
 
@@ -311,7 +316,8 @@ Example for your health system: A Patient model could represent a person who has
 Model (Patient Model)
 
 
-`<php?
+```
+<php?
 from flask_sqlalchemy import SQLAlchemy
 from datetime import datetime
     # Khởi tạo đối tượng SQLAlchemy
@@ -336,7 +342,7 @@ class Patient(db.Model):
         [self.name](http://self.name/) = name
         self.birth_date = birth_date
         self.medical_history = medical_history
-`
+```
 
 
 ***
@@ -381,7 +387,8 @@ In the context of your health management system, CRUD operations would handle ta
 Example Code for a Health Management System using ORM (SQLAlchemy) Let’s say you’re using Flask for the backend and SQLAlchemy as the ORM. Here's an example of how you might structure the code for the Patient model and CRUD operations. CRUD Operations (Using ORM)
 Create
 
-`def create_patient(name, birth_date, medical_history=None):
+```
+def create_patient(name, birth_date, medical_history=None):
     new_patient = Patient(name=name, birth_date=birth_date, medical_history=medical_history)
     db.session.add(new_patient)
     db.session.commit()
@@ -392,12 +399,14 @@ Read (Retrieve All Patients)
     return Patient.query.all()
 Read (Retrieve a Single Patient by ID)
 def get_patient_by_id(patient_id):
-    return Patient.query.get(patient_id)`
+    return Patient.query.get(patient_id)
+```
 
 
 Update (Modify Patient Data):
 
-`def update_patient(patient_id, name=None, birth_date=None, medical_history=None):
+```
+def update_patient(patient_id, name=None, birth_date=None, medical_history=None):
     patient = Patient.query.get(patient_id)
     if patient:
         if name:
@@ -407,15 +416,18 @@ Update (Modify Patient Data):
         if medical_history:
             patient.medical_history = medical_history
         db.session.commit()
-    return patient`
+    return patient
+```
 
 
 Delete (Remove a Patient):
 
-`def delete_patient(patient_id):
+```
+def delete_patient(patient_id):
     patient = Patient.query.get(patient_id)
     if patient:
         db.session.delete(patient)
         db.session.commit()
-    return patient`
+    return patient
+```
 
