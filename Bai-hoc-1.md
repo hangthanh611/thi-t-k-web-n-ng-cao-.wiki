@@ -67,7 +67,8 @@ Function Calls: Functions were discussed as a method for breaking up code into r
 Review Outcome: The task was completed successfully. All concepts related to control structures in PHP were covered effectively, and understanding of how to manage control flow in PHP was demonstrated.
 
 
-`<?php
+```
+<?php
 
 $age = 20;
 
@@ -76,7 +77,8 @@ if ($age >= 18) {
 } else {
     echo "Bạn chưa đủ tuổi trưởng thành.";
 }
-?>`
+?>
+```
 
 ***
 # User Story 3:
@@ -97,7 +99,8 @@ _ Calling Methods: Methods are invoked using the object or the class name, depen
 
 Review Outcome: This user story was completed successfully. The concept of methods, including access modifiers and static methods, was well understood.
 
-`<?php
+```
+<?php
 class Calculator {
     
     public function add($a, $b) {
@@ -116,7 +119,8 @@ echo "Kết quả cộng: " . $calc->add(5, 3) . "<br>";
 
 // Gọi phương thức subtract
 echo "Kết quả trừ: " . $calc->subtract(5, 3);  // 
-?>`
+?>
+```
 
 
 ***
