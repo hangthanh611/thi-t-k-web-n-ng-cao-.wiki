@@ -24,7 +24,8 @@ $say = "hello";
 
 Example:
 
-```php
+```
+<?php
 
  namespace App\Http\Controllers;
 
