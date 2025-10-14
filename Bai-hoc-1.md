@@ -34,7 +34,7 @@ class testController extends Controller
 {
     public function index(){
 
-        $nguyet = "Hang say Hello";
+        $hang = "Hang say Hello";
         echo $hang;
     return view('testView');
     }
