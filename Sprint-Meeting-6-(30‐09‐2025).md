@@ -3,14 +3,20 @@
 # 3.1: Triển khai thư viện PHP trong laravel
 Laravel hỗ trợ cài đặt thư viện PHP thông qua Composer – công cụ quản lý gói (package manager) phổ biến trong PHP.
 Mỗi gói (package) đều được định nghĩa trong file composer.json.
+
 ```composer require vendor/package-name```
+
 Ví dụ, trong Shop Bán Hoa, ta có thể dùng các thư viện:
-intervention/image: Xử lý, resize ảnh hoa
-barryvdh/laravel-dompdf: Xuất hóa đơn PDF
-nesbot/carbon: Xử lý ngày tháng đặt hàng
+* intervention/image: Xử lý, resize ảnh hoa
+* barryvdh/laravel-dompdf: Xuất hóa đơn PDF
+* nesbot/carbon: Xử lý ngày tháng đặt hàng
+
 Ví dụ cài thư viện xử lý ảnh hoa:
+
 ```composer require intervention/image```
+
 Cấu hình sử dụng:
+
 ```use Intervention\Image\Facades\Image;
 
 public function upload(Request $request)
@@ -27,6 +33,7 @@ Mục tiêu:
 #  Session trong Laravel
 
 Session dùng để lưu trữ thông tin đăng nhập, giỏ hàng, token bảo mật,…
+
 ```Session::put('user_id', $user->id);
 Session::put('user_name', $user->name);
 ```
@@ -36,11 +43,14 @@ Session::put('user_name', $user->name);
 }
 ```
 # Xóa session khi đăng xuất:
+
 ```Session::flush();```
+
 CSRF (Cross-Site Request Forgery)
 
 Laravel tự động bảo vệ form bằng CSRF Token, ngăn kẻ tấn công gửi request giả mạo.
 Trong Blade form luôn thêm:
+
 ```<form method="POST" action="{{ route('flowers.store') }}">
     @csrf
     <!-- nội dung form -->
@@ -49,6 +59,7 @@ Trong Blade form luôn thêm:
 Ví dụ minh họa
 
 Giả sử người dùng đang mua hoa và thêm vào giỏ hàng:
+
 ```public function addToCart(Request $request, $flowerId)
 {
     $cart = Session::get('cart', []);
@@ -63,6 +74,7 @@ Mục tiêu:Xác thực dữ liệu đầu vào (validation) để tránh lỗi 
 # Lý thuyết
 Laravel cung cấp hàm validate() trong controller để kiểm tra dữ liệu trước khi lưu vào database.
 # Ví dụ khi thêm sản phẩm hoa mới:
+
 ```public function store(Request $request)
 {
     $validated = $request->validate([
