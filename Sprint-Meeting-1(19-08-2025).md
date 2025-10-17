@@ -1,5 +1,4 @@
-# user story 1
-# Module 1
+# user story 1:Module 1
 # PHP
 # 1.1 Giới thiệu về PHP
 ## PHP (Hypertext Preprocessor) là ngôn ngữ lập trình phía server (server‑side) phổ biến để phát triển ứng dụng web. Một số điểm chính:
@@ -237,3 +236,4 @@ echo "</ul>";
     <input type="submit" value="Thêm">
 </form>
 ```
+# user story 2:kết quả chương trình
