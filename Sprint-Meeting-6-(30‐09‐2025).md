@@ -1,4 +1,4 @@
-# User Story : Module 3
+# User Story 13: Module 3
 # Tích hợp PHP với Laravel
 # 3.1: Triển khai thư viện PHP trong laravel
 Laravel hỗ trợ cài đặt thư viện PHP thông qua Composer – công cụ quản lý gói (package manager) phổ biến trong PHP.
