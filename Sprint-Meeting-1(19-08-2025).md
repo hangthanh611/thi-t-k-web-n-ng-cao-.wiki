@@ -1,6 +1,6 @@
-#  Module 1
-# [text](url):PHP
-[text](url):1.1 Giới thiệu về PHP
+# Module 1
+# PHP
+# 1.1 Giới thiệu về PHP
 ****PHP (Hypertext Preprocessor) là ngôn ngữ lập trình phía server (server‑side) phổ biến để phát triển ứng dụng web. Một số điểm chính:
 
 * Được thiết kế để nhúng vào HTML và xử lý request trên server.
@@ -10,7 +10,7 @@
 ```<?php
 echo "Xin chào, chào mừng bạn đến với PHP!";
 ?>```
-[text](url):1.2 Cú pháp PHP
+# 1.2 Cú pháp PHP
 Cú pháp PHP rất gần gũi và dễ hiểu, đặc biệt đối với người mới học lập trình web.
 
 ****Thẻ mở và đóng
@@ -31,7 +31,7 @@ PHP hỗ trợ nhiều cách viết chú thích:
 nhiều dòng */```
 ****Heredoc và Nowdoc
 Hai cú pháp này cho phép khai báo chuỗi nhiều dòng, thường dùng khi cần in văn bản hoặc HTML dài.
-[text](url):1.3 Cấu trúc điều khiển PHP
+# 1.3 Cấu trúc điều khiển PHP
 
-[text](url):1.4 Hàm
-[text](url):1.5 Vai trò của PHP trong phát triển Web
+# 1.4 Hàm
+# 1.5 Vai trò của PHP trong phát triển Web
