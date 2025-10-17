@@ -25,6 +25,7 @@ Mối quan hệ giữa các bảng được định nghĩa bằng các hàm tron
 2.Categories – loại hoa (hoa sinh nhật, hoa cưới, hoa tang lễ, …)
 3.Flowers – thông tin từng loại hoa (tên, giá, mô tả, ảnh, loại)
 4.Orders – đơn đặt hoa của khách hàng
+# User story 8
 # 2.4.1: Migration
 Migration trong Laravel là cơ chế định nghĩa và thay đổi cấu trúc database bằng code PHP, thay vì SQL thủ công. Giống "version control" cho database.
 # Lệnh Migration thường dùng
@@ -74,7 +75,7 @@ Schema::create('orders', function (Blueprint $table) {
     $table->timestamps();
 });
 ```
-
+# User story 9
 # 2.4.2: Eloquent ORM
 Eloquent ORM là hệ thống ORM tích hợp Laravel, cung cấp Active Record pattern để tương tác database qua code PHP hướng đối tượng.
 # Đặc điểm chính
