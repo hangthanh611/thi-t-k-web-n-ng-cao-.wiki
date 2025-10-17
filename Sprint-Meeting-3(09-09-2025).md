@@ -13,6 +13,7 @@ Route::get('/hello', function() { return 'Xin chào'; });
 * Named route: Gắn "nhãn" giúp gọi bằng route() thay vì viết chuỗi URL → dễ bảo trì.
 * Middleware: Lớp lọc/bảo vệ chạy trước (auth, throttle...).
 * Gom nhóm: prefix, name, middleware giúp tránh lặp khi có nhiều route cùng ngữ cảnh.
+# User story 5
 # 2.2: Controller
 Controller là người điều phối: nhận request (từ route), gọi Model / Service để xử lý nghiệp vụ, sau đó trả về phản hồi (View / JSON / redirect). Mục tiêu: giữ route gọn, gom logic theo chủ đề và tạo điểm mở rộng sạch sẽ.
 ```
@@ -57,7 +58,7 @@ class TourController extends Controller
     }
 }
 ```
-
+# User Story 6
 # 2.3: View
 View là tầng trình bày: nhận dữ liệu đã chuẩn hóa từ controller rồi tạo HTML cho trình duyệt. View không nên tự truy vấn DB hay chứa nghiệp vụ phức tạp – điều đó giúp thay đổi giao diện mà không ảnh hưởng logic.
 ```
