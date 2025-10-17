@@ -70,8 +70,8 @@ View là tầng trình bày: nhận dữ liệu đã chuẩn hóa từ controlle
 </ul>
 ```
 # Các điểm chính
-Layout tái sử dụng: @extends() + @section().
-Escape mặc định: {{ }} an toàn XSS; {!! !!} chỉ khi tin tưởng nguồn.
-Tái sử dụng: @include, components cho các khối lặp.
-Phân trang: {{ $list->links() }} tạo sẵn HTML.
-Giảm logic: Chuẩn bị dữ liệu đầy đủ ở controller (ví dụ format số, gắn cờ trạng thái).
+* Layout tái sử dụng: @extends() + @section().
+* Escape mặc định: {{ }} an toàn XSS; {!! !!} chỉ khi tin tưởng nguồn.
+* Tái sử dụng: @include, components cho các khối lặp.
+* Phân trang: {{ $list->links() }} tạo sẵn HTML.
+* Giảm logic: Chuẩn bị dữ liệu đầy đủ ở controller (ví dụ format số, gắn cờ trạng thái).
