@@ -174,13 +174,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 ```
 
 ***
-# Shrint Meeting 3: ‹ Module & Revien>
 
-Hệ thống quản lý cá nhân
-
-đối tượng: bệnh nhân Bác sĩ Hệ thống blockchain Quản trị viên
-
-***
 # User Strong 5: Route
 ## Route Introduction
 * Điều khiển / định tuyến bộ điều khiển (Contreller) thực hiện gửi dữ liệu ( Model) ra bộ hiển thị (view)
@@ -188,14 +182,6 @@ Hệ thống quản lý cá nhân
 * Controller là nơi xử lý logic giữa Route và View (hoặc Model).
 * Nhận request từ người dùng → xử lý → trả về response (HTML, JSON…).
 * Theo chuẩn OOP, Controller nên gọn, chia nhỏ logic ra các lớp Service nếu cần.
-# Luồng cơ bản:
-Route → Controller → Model → View
-
-#Minh họa controller đặc sắc:
-
-Chức năng: Bệnh nhân cấp quyền truy cập hồ sơ y tế cho bác sĩ
-
-
 ```
 namespace App\Http\Controllers;
 
