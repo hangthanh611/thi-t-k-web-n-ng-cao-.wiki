@@ -8,9 +8,11 @@
 * Phiên bản hiện đại (PHP 7, PHP 8) có hiệu năng tốt, hỗ trợ kiểu tường minh, arrow functions, match expression...
 * Laravel là một framework PHP hiện đại dựa trên nhiều đặc tính của PHP và khuyến khích lập trình theo mô hình MVC.
 
-```<?php
+```
+<?php
 echo "Xin chào, chào mừng bạn đến với PHP!";
-?>```
+?>
+```
 
 
 # 1.2 Cú pháp PHP
