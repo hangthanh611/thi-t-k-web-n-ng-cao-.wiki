@@ -159,8 +159,10 @@ Eloquent ORM là hệ thống ORM tích hợp Laravel, cung cấp Active Record 
 4.Quan hệ & Eager Loading Constraints
 ```$orders = Order::with(['user', 'flower.category'])->get();```
 5.Pagination
-```$flowers = Flower::paginate(10);
+```$flowers = Flower::paginate(10);```
+
 6.Scopes (Query Scopes)
+
 ```public function scopePopular($query)
 {
     return $query->where('price', '>', 300000);
