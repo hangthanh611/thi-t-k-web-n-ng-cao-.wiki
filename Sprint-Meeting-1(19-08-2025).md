@@ -7,10 +7,14 @@
 * Thường chạy trong ngăn xếp LAMP/LEMP (Linux, Apache/Nginx, MySQL/MariaDB, PHP).
 * Phiên bản hiện đại (PHP 7, PHP 8) có hiệu năng tốt, hỗ trợ kiểu tường minh, arrow functions, match expression...
 * Laravel là một framework PHP hiện đại dựa trên nhiều đặc tính của PHP và khuyến khích lập trình theo mô hình MVC.
+
 ```<?php
 echo "Xin chào, chào mừng bạn đến với PHP!";
 ?>```
+
+
 # 1.2 Cú pháp PHP
+
 Cú pháp PHP rất gần gũi và dễ hiểu, đặc biệt đối với người mới học lập trình web.
 
 ****Thẻ mở và đóng
@@ -18,18 +22,24 @@ Mã PHP được bao trong cặp thẻ ```<?php ... ?>```, phần nằm trong đ
 
 ****Biến và kiểu dữ liệu
 Biến trong PHP bắt đầu bằng dấu ``$`` và có thể chứa nhiều loại dữ liệu khác nhau: số, chuỗi, mảng, boolean, đối tượng,…
+
 ```<?php
 $name = "Hằng";
 $age = 20;
 echo "$name năm nay $age tuổi.";
 ?>```
+
+
 ****Comment (chú thích)
 PHP hỗ trợ nhiều cách viết chú thích:
+
+
 ```// Đây là chú thích 1 dòng
 Đây cũng là chú thích 1 dòng
 /* Đây là chú thích
 nhiều dòng */```
-****Heredoc và Nowdoc
+
+ ## Heredoc và Nowdoc
 Hai cú pháp này cho phép khai báo chuỗi nhiều dòng, thường dùng khi cần in văn bản hoặc HTML dài.
 # 1.3 Cấu trúc điều khiển PHP
 
