@@ -1,5 +1,5 @@
 # User story 3: Module 1 
-#1.6: Giới Thiệu Laravel
+# 1.6: Giới Thiệu Laravel
 Laravel là một framework PHP mã nguồn mở được thiết kế để giúp việc phát triển ứng dụng web trở nên nhanh chóng, dễ bảo trì và linh hoạt. Nó tuân theo mô hình MVC (Model – View – Controller), giúp tách biệt rõ ràng giữa xử lý dữ liệu, giao diện và logic điều khiển.
 
 Ưu điểm chính của Laravel:
@@ -11,7 +11,7 @@ Laravel là một framework PHP mã nguồn mở được thiết kế để gi�
 Ví dụ thực tế: Laravel được dùng để phát triển các website bán hàng, hệ thống quản trị nội dung, API cho mobile app, hoặc các hệ thống nội bộ doanh nghiệp.
 
 
-#1.7: Cài đặt môi trường phát triển laravel
+# 1.7: Cài đặt môi trường phát triển laravel
 1.Yêu cầu hệ thống
 
 Để chạy được Laravel, bạn cần:
@@ -49,7 +49,7 @@ Laravel sẽ chạy tại địa chỉ ⁦http://127.0.0.1:8000⁩.
 		-XAMPP / Laragon: hỗ trợ server và MySQL.
 		-Postman: kiểm thử API.
 		-GitHub: quản lý phiên bản mã nguồn.
-#1.8: Cấu trúc Code Laravel
+# 1.8: Cấu trúc Code Laravel
 Sau khi cài đặt, Laravel có cấu trúc thư mục như sau:
 ```
 example-app/
