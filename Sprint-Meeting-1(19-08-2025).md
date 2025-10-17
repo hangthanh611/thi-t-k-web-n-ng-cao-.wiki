@@ -1,7 +1,7 @@
 # Module 1
 # PHP
 # 1.1 Giới thiệu về PHP
-****PHP (Hypertext Preprocessor) là ngôn ngữ lập trình phía server (server‑side) phổ biến để phát triển ứng dụng web. Một số điểm chính:
+## PHP (Hypertext Preprocessor) là ngôn ngữ lập trình phía server (server‑side) phổ biến để phát triển ứng dụng web. Một số điểm chính:
 
 * Được thiết kế để nhúng vào HTML và xử lý request trên server.
 * Thường chạy trong ngăn xếp LAMP/LEMP (Linux, Apache/Nginx, MySQL/MariaDB, PHP).
