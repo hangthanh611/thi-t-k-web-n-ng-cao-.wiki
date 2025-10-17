@@ -168,5 +168,7 @@ Eloquent ORM là hệ thống ORM tích hợp Laravel, cung cấp Active Record 
     return $query->where('price', '>', 300000);
 }
 ```
-	→ Gọi trong controller:
+	
+→ Gọi trong controller:
+
 ```$popularFlowers = Flower::popular()->get();```
