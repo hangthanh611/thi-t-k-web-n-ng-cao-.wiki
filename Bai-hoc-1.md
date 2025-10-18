@@ -182,40 +182,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 * Controller là nơi xử lý logic giữa Route và View (hoặc Model).
 * Nhận request từ người dùng → xử lý → trả về response (HTML, JSON…).
 * Theo chuẩn OOP, Controller nên gọn, chia nhỏ logic ra các lớp Service nếu cần.
-```
-namespace App\Http\Controllers;
 
-use App\Models\MedicalRecord;
-use App\Models\Permission;
-use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Auth;
-
-class PermissionController extends Controller
-{
-    public function grantAccess(Request $request)
-    {
-        $request->validate([
-            'record_id' => 'required|exists:medical_records,id',
-            'doctor_id' => 'required|exists:users,id',
-        ]);
-
-        // Kiểm tra xem hồ sơ này có thuộc về bệnh nhân đang đăng nhập không
-        $record = MedicalRecord::where('id', $request->record_id)
-                               ->where('user_id', Auth::id())
-                               ->firstOrFail();
-
-        // Tạo quyền truy cập mới
-        Permission::create([
-            'medical_record_id' => $record->id,
-            'user_id'           => $request->doctor_id,
-            'permission_level'  => 'read', // có thể mở rộng thành 'write', 'full',...
-            'granted_at'        => now(),
-        ]);
-
-        return redirect()->back()->with('success', 'Đã cấp quyền cho bác sĩ.');
-    }
-}
-```
 ***
 #  User Story 6 : View
 1. Khái niệm
