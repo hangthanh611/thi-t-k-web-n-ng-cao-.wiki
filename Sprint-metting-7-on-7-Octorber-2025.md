@@ -11,7 +11,7 @@ DELETE: Xóa sản phẩm.
 API tuân theo nguyên tắc REST, trả về dữ liệu ở định dạng JSON và sử dụng HTTP Status Code để thông báo kết quả.
 
 * Code:
-📍 Routes API
+Routes API
 
 Tạo file routes/api.php (tự động có sẵn khi cài Laravel).
 `php artisan make:model Product -m
