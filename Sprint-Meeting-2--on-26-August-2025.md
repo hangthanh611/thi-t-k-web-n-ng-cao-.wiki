@@ -5,8 +5,11 @@
 
 Ưu điểm chính của Laravel:
 ✅ Cú pháp rõ ràng, dễ đọc, dễ học.
+
 ✅ Tích hợp nhiều tính năng mạnh như: Routing, Authentication, Eloquent ORM, Blade Template Engine.
+
 ✅ Có hệ thống migration giúp quản lý cơ sở dữ liệu dễ dàng.
+
 ✅ Cộng đồng lớn và nhiều tài liệu hỗ trợ.
 
 Ví dụ thực tế: Laravel được dùng để phát triển các website bán hàng, hệ thống quản trị nội dung, API cho mobile app, hoặc các hệ thống nội bộ doanh nghiệp.
