@@ -54,6 +54,7 @@ Route::get('/categories', [CategoryController::class, 'index']);
 }
 ```
 # GET API để lấy danh mục hoa
+
 ```public function index()
 {
     $categories = Category::all();
@@ -62,7 +63,8 @@ Route::get('/categories', [CategoryController::class, 'index']);
         'message' => 'Danh sách danh mục hoa',
         'data' => $categories
     ]);
-}```
+}
+```
 
 # User Story 15:API Controller
 
