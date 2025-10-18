@@ -68,28 +68,31 @@ Route::get('/categories', [CategoryController::class, 'index']);
 
 1.Mô tả
 
-API Controller là nơi xử lý logic của API — tiếp nhận request, truy vấn dữ liệu và trả kết quả JSON.
+* API Controller là nơi xử lý logic của API — tiếp nhận request, truy vấn dữ liệu và trả kết quả JSON.
+
 Trong dự án Shop Bán Hoa, ta có:
-Api\FlowerController
-Api\CategoryController
+* Api\FlowerController
+* Api\CategoryController
 
 2.Code
 
 # Tạo controller
 
-```php artisan make:controller Api/FlowerController
+```
+php artisan make:controller Api/FlowerController
 php artisan make:controller Api/CategoryController
+
 ```
 
 App/Http/Controllers/Api/FlowerController.php
 
-```namespace App\Http\Controllers\Api;
+```namespace App\Http\Controllers\Api;```
 
 use App\Http\Controllers\Controller;
 use App\Models\Flower;
 use Illuminate\Http\Request;
 
-class FlowerController extends Controller
+```class FlowerController extends Controller
 {
     public function index()
     {
