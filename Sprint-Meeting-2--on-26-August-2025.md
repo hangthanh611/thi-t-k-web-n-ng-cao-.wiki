@@ -77,6 +77,7 @@ database/migrations: định nghĩa cấu trúc DB.
 Giả sử ta muốn tạo một trang web hiển thị “Chào mừng đến với Laravel Framework”.
 
 1.Định nghĩa Route
+
 2.Tạo Controller
 app/Http/Controllers/WelcomeController.php
 ```
