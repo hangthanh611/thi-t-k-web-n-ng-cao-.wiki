@@ -43,7 +43,6 @@ Bước 4: Chạy ứng dụng
 php artisan serve
 ```
 Kết quả:
-Laravel sẽ chạy tại địa chỉ ⁦http://127.0.0.1:8000⁩.
 
 3.Công cụ hỗ trợ
 		-Visual Studio Code: soạn thảo code.
