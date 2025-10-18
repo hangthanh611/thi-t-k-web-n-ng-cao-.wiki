@@ -4,6 +4,7 @@
 * Nó tuân theo mô hình MVC (Model – View – Controller), giúp tách biệt rõ ràng giữa xử lý dữ liệu, giao diện và logic điều khiển.
 
 Ưu điểm chính của Laravel:
+
 ✅ Cú pháp rõ ràng, dễ đọc, dễ học.
 
 ✅ Tích hợp nhiều tính năng mạnh như: Routing, Authentication, Eloquent ORM, Blade Template Engine.
