@@ -62,7 +62,8 @@ Route::get('/categories', [CategoryController::class, 'index']);
         'message' => 'Danh sách danh mục hoa',
         'data' => $categories
     ]);
-}
+}```
+
 # User Story 15:API Controller
 
 1.Mô tả
@@ -75,10 +76,13 @@ Api\CategoryController
 2.Code
 
 # Tạo controller
+
 ```php artisan make:controller Api/FlowerController
 php artisan make:controller Api/CategoryController
 ```
+
 App/Http/Controllers/Api/FlowerController.php
+
 ```namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
@@ -98,7 +102,9 @@ class FlowerController extends Controller
     }
 }
 ```
+
 App/Http/Controllers/Api/CategoryController.php
+
 ```namespace App\Http\Controllers\Api;
 
 use App\Http\Controllers\Controller;
