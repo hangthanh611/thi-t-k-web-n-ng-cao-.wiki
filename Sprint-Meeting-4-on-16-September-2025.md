@@ -21,10 +21,15 @@ Mỗi bảng trong database tương ứng với 1 Model.
 Tên Model viết số ít, chữ đầu viết hoa (ví dụ: Flower, Category, User, Order).
 Mối quan hệ giữa các bảng được định nghĩa bằng các hàm trong Model (hasMany, belongsTo, v.v.).
 # Các bảng chính
+
 1.Users – thông tin người dùng
+
 2.Categories – loại hoa (hoa sinh nhật, hoa cưới, hoa tang lễ, …)
+
 3.Flowers – thông tin từng loại hoa (tên, giá, mô tả, ảnh, loại)
+
 4.Orders – đơn đặt hoa của khách hàng
+
 # User story 8
 # 2.4.1: Migration
 Migration trong Laravel là cơ chế định nghĩa và thay đổi cấu trúc database bằng code PHP, thay vì SQL thủ công. Giống "version control" cho database.
